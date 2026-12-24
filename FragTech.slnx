@@ -1,0 +1,14 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Folder Name="/common/">
+    <File Path="common/f_types.h" />
+    <File Path="common/gm_public.h" />
+    <File Path="common/r_public.h" />
+  </Folder>
+  <Project Path="ftgamex64/ftgamex64.vcxproj" />
+  <Project Path="motor/motor.vcxproj" />
+  <Project Path="render/render.vcxproj" />
+</Solution>
