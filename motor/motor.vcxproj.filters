@@ -15,10 +15,10 @@
     </Filter>
   </ItemGroup>
   <ItemGroup>
-    <ClCompile Include="main.c">
+    <ClCompile Include="sys_win.c">
       <Filter>Source Files</Filter>
     </ClCompile>
-    <ClCompile Include="sys_win.c">
+    <ClCompile Include="sys_con_win.c">
       <Filter>Source Files</Filter>
     </ClCompile>
   </ItemGroup>

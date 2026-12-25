@@ -1,7 +1,7 @@
 #pragma once
 #include "f_types.h"
 
-#define REF_API_VERSION 001
+#define REF_API_VERSION 1
 typedef struct {
 	void(*log_msg)(const char* text);
 }ref_import_t;

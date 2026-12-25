@@ -8,7 +8,7 @@
     <File Path="common/gm_public.h" />
     <File Path="common/r_public.h" />
   </Folder>
-  <Project Path="ftgamex64/ftgamex64.vcxproj" />
-  <Project Path="motor/motor.vcxproj" />
-  <Project Path="render/render.vcxproj" />
+  <Project Path="ftgamex64/ftgamex64.vcxproj" Id="20969a13-0e07-408c-b300-b94cde241487" />
+  <Project Path="motor/motor.vcxproj" Id="23fe7cb3-7eea-429c-a153-c07722360bb8" />
+  <Project Path="render/render.vcxproj" Id="2a0541e0-d697-4aeb-bad0-af0d1df2fb15" />
 </Solution>
